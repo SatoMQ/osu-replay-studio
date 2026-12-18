@@ -1,0 +1,9 @@
+.g-player-profile .g-bulk-search { margin-block-start: 5px; font-size: 12px; }
+.g-bulk-link { display: grid; gap: 8px; }
+.g-bulk-link .g-bulk-examples { min-width: 0; }
+.g-bulk-examples ul { list-style: none; padding: 0; margin: 4px 0 0; }
+.g-bulk-examples li { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding-block: 4px; border-block-end: 1px solid var(--g-line); }
+.g-bulk-examples li > span { min-width: 0; overflow-wrap: anywhere; }
+.g-bulk-examples time { flex: none; font-size: 12px; font-variant-numeric: tabular-nums; }
+.g-bulk-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; }
+.g-bulk-link > button { justify-self: start; }

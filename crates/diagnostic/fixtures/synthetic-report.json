@@ -1,0 +1,19 @@
+{
+  "client": "Lazer",
+  "matching": {
+    "reconstructed": 4,
+    "ambiguous": 1,
+    "unmatched": 2,
+    "circle_count": 7,
+    "primary_rejection_reasons": { "synthetic_ambiguous": 1, "synthetic_no_window": 2 },
+    "discovery": { "in_window_pairs": 8, "outside_radius_pairs": 3, "inside_radius_pairs": 5 },
+    "judgements": null
+  },
+  "comparison": {
+    "counts_by_rust_status": {
+      "RECONSTRUCTED": { "osra_same_tap_time": 4, "critique_same_tap_offset": 4 }
+    }
+  },
+  "mechanical_errors": null,
+  "raw_input": { "presses": 5, "releases": 5 }
+}

@@ -1,0 +1,34 @@
+.visual-evidence { min-width:0; display:grid; grid-template-columns:minmax(0,1fr); gap:8px; padding-block:12px; border-block:1px solid #354263; font-size:14px; line-height:1.4; font-variant-numeric:tabular-nums }
+.visual-evidence small { color:#adb9d6; font-size:12px }
+.note-scroll { overflow-x:auto; background:#11182b; border-radius:8px; padding:8px 4px; font-size:12px }
+.note-scroll span { padding-inline:4px }
+.note-row { display:flex; margin:4px 0 }
+.note-row button { flex:1; display:grid; gap:2px; min-width:0; border:0; padding:4px 0; background:transparent; border-radius:4px; color:#edf1ff; font:inherit; text-align:center }
+.note-row button span { padding:0 }
+.note-row .stem { position:relative; height:64px; background:linear-gradient(transparent 49%,#677796 49% 51%,transparent 51%) }
+.stem i { position:absolute; width:8px; left:calc(50% - 4px); background:#829bff; border-radius:2px; min-height:2px }
+.note-row button[aria-pressed=true] { color:#f2ce88; background:#383449; box-shadow:inset 0 0 0 1px #f2ce88 }
+.note-row button[aria-pressed=true] i { background:#f2ce88 }
+.visual-evidence button:hover { background:#293756 }
+.visual-evidence button:focus-visible { outline:2px solid #f2ce88; outline-offset:-2px }
+.visual-evidence .event-mark,.loss-row { display:grid; align-items:center; grid-template-columns:1fr auto auto; width:100%; gap:8px; text-align:left; font-size:13px; font-weight:400; color:#edf1ff; background:#11182b; border:0; border-radius:4px; padding:8px }
+.event-mark time { color:#b5c5ff }
+.loss-row { grid-template-columns:68px 1fr 56px; text-align:right }
+.loss-row meter { width:100% }
+.loss-row meter::-webkit-meter-optimum-value { background:#829bff }
+.radius-chart { display:grid; grid-template-columns:1fr auto; gap:8px; padding:12px; border-radius:8px; background:#11182b }
+.radius-chart div { position:relative; grid-column:1/-1; background:#2c3858; height:8px }
+.radius-chart div:after { content:''; position:absolute; left:var(--edge); top:-4px; height:16px; border-right:2px solid white }
+.radius-chart b { display:block; height:100%; background:#f2ce88 }
+.radius-chart small:last-child { text-align:right }
+.attempt-picker {display:flex; align-items:end; flex-wrap:wrap; gap:8px}
+.attempt-picker label {display:grid; gap:4px; max-width:100%; color:#adb9d6; font-size:12px}
+.attempt-picker select {min-width:0; width:100%}
+.attempt-result {border-left:3px solid #829bff; padding-left:10px}
+.attempt-result p {margin:3px 0}
+.note-row[data-series=attempt] i {background:#76d5cd}
+.note-row button:is(:focus-visible,:hover) .stem {background-color:#293756}
+.note-row button:is(:focus-visible,:hover) .deviation {color:#f2ce88}
+.note-scroll .stem {height:44px}
+.note-scroll {scroll-margin-top:44px}
+.note-row button {scroll-margin-block:58px 8px}

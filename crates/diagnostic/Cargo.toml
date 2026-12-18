@@ -1,0 +1,23 @@
+[package]
+name = "replay-diagnostic"
+version = "0.1.0"
+edition = "2021"
+
+[features]
+e2e-tests = []
+
+[dependencies]
+bincode = "1.3.3"
+replay-automation = { path = "../automation" }
+replay-library = { path = "../library" }
+tempfile = "3"
+replay-telemetry = { path = "../telemetry" }
+liblzma = "0.4"
+md5 = "0.7"
+rosu-map = "0.2"
+rosu-replay = "0.3"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[dev-dependencies]
+rusqlite = { version = "0.43", features = ["bundled"] }

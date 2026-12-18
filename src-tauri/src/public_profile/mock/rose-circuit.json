@@ -1,0 +1,222 @@
+{
+  "user": {
+    "id": 9100000001,
+    "username": "Rose Circuit",
+    "avatar_key": "rose-circuit",
+    "country_code": "KZ",
+    "statistics": {
+      "pp": 5842.75,
+      "hit_accuracy": 97.86,
+      "global_rank": 24817,
+      "country_rank": 306
+    },
+    "rank_history": {
+      "end_ms": 1797465600000,
+      "data": [
+        28942,
+        28826,
+        28769,
+        28841,
+        28592,
+        28419,
+        28367,
+        28371,
+        28240,
+        28413,
+        28311,
+        27965,
+        27533,
+        27486,
+        27342,
+        27325,
+        27193,
+        26901,
+        26681,
+        26742,
+        26802,
+        26879,
+        26866,
+        26612,
+        26638,
+        26709,
+        26427,
+        26115,
+        25902,
+        25921,
+        25833,
+        25610,
+        25446,
+        25611,
+        25583,
+        25378,
+        25354,
+        25022,
+        24908,
+        24989,
+        24903,
+        24817
+      ]
+    }
+  },
+  "best": [
+    {
+      "id": 70100001,
+      "beatmapset": {
+        "title": "Mica Platform"
+      },
+      "beatmap": {
+        "version": "Thirteen Steps"
+      },
+      "rank": "S",
+      "mods": [
+        {
+          "acronym": "HD"
+        },
+        {
+          "acronym": "HR"
+        }
+      ],
+      "accuracy": 0.9912,
+      "pp": 286.34,
+      "played_at_ms": 1797013451000
+    },
+    {
+      "id": 70100002,
+      "beatmapset": {
+        "title": "Northbound Lattice"
+      },
+      "beatmap": {
+        "version": "Glacier"
+      },
+      "rank": "A",
+      "mods": [
+        {
+          "acronym": "HD"
+        }
+      ],
+      "accuracy": 0.9814,
+      "pp": 259.17,
+      "played_at_ms": 1796297502000
+    },
+    {
+      "id": 70100003,
+      "beatmapset": {
+        "title": "Paper Observatory"
+      },
+      "beatmap": {
+        "version": "Aperture"
+      },
+      "rank": "S",
+      "mods": [],
+      "accuracy": 0.9929,
+      "pp": 247.62,
+      "played_at_ms": 1795630226000
+    },
+    {
+      "id": 70100004,
+      "beatmapset": {
+        "title": "Cinder Interval"
+      },
+      "beatmap": {
+        "version": "Static"
+      },
+      "rank": "S",
+      "mods": [
+        {
+          "acronym": "DT"
+        }
+      ],
+      "accuracy": 0.9953,
+      "pp": 232.81,
+      "played_at_ms": 1797441017000
+    },
+    {
+      "id": 70100005,
+      "beatmapset": {
+        "title": "Quiet Array"
+      },
+      "beatmap": {
+        "version": "Pulse"
+      },
+      "rank": "A",
+      "mods": [
+        {
+          "acronym": "HR"
+        }
+      ],
+      "accuracy": 0.9711,
+      "pp": 219.45,
+      "played_at_ms": 1795964881000
+    }
+  ],
+  "recent": [
+    {
+      "id": 70100006,
+      "beatmapset": {
+        "title": "Switchyard Rain"
+      },
+      "beatmap": {
+        "version": "Sixth Track"
+      },
+      "rank": "B",
+      "mods": [
+        {
+          "acronym": "HD"
+        }
+      ],
+      "accuracy": 0.9431,
+      "pp": null,
+      "played_at_ms": 1797441952000
+    },
+    {
+      "id": 70100004,
+      "beatmapset": {
+        "title": "Cinder Interval"
+      },
+      "beatmap": {
+        "version": "Static"
+      },
+      "rank": "S",
+      "mods": [
+        {
+          "acronym": "DT"
+        }
+      ],
+      "accuracy": 0.9953,
+      "pp": 232.81,
+      "played_at_ms": 1797441017000
+    },
+    {
+      "id": 70100007,
+      "beatmapset": {
+        "title": "Northbound Lattice"
+      },
+      "beatmap": {
+        "version": "Glacier"
+      },
+      "rank": "A",
+      "mods": [
+        {
+          "acronym": "HD"
+        }
+      ],
+      "accuracy": 0.9659,
+      "pp": 197.08,
+      "played_at_ms": 1797440323000
+    },
+    {
+      "id": 70100008,
+      "beatmapset": {
+        "title": "Reed Relay"
+      },
+      "beatmap": {
+        "version": "Pulse"
+      },
+      "rank": "A",
+      "mods": [],
+      "accuracy": 0.9788,
+      "pp": 163.48,
+      "played_at_ms": 1797329166000
+    }
+  ]
+}

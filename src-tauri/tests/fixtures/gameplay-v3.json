@@ -1,0 +1,169 @@
+{
+  "protocolVersion": 3,
+  "engine": "ppy-osu",
+  "engineVersion": "2026.1204.0",
+  "engineRevision": "95df2fd0baece0fb5a51e7d7b95cdcf2f3d0ffbc",
+  "status": "ok",
+  "error": null,
+  "runtime": {
+    "executionMode": "SingleThread",
+    "referenceStepMs": 16,
+    "completionTimeoutSeconds": 70
+  },
+  "source": {
+    "client": "stable",
+    "replayFormatVersion": 20200101,
+    "osuVersion": "20200101",
+    "clientHint": null
+  },
+  "recorded": {
+    "score": 0,
+    "headerScore": 0,
+    "scoreAfterScoreMigration": 492500,
+    "accuracy": 1,
+    "maxCombo": 0,
+    "finalCombo": null,
+    "judgementCounts": {
+      "Great": 0,
+      "Ok": 0,
+      "Meh": 0,
+      "Geki": 0,
+      "Katu": 0,
+      "Miss": 0
+    },
+    "totalScoreWithoutMods": 500000
+  },
+  "reconstructed": {
+    "score": 11723,
+    "scoreWithoutMods": 11902,
+    "scoreBasis": "ppy-osu-scoreprocessor-with-classic-mod; not stable binary scoring",
+    "accuracy": 0.11702127659574468,
+    "maxCombo": 1,
+    "finalCombo": 0,
+    "completed": true,
+    "completionStatus": "complete",
+    "mismatch": {
+      "detected": true,
+      "metrics": {
+        "score": null,
+        "accuracy": true,
+        "maxCombo": true,
+        "finalCombo": null,
+        "judgementCounts": true
+      }
+    },
+    "judgementCounts": {
+      "Miss": 2,
+      "Ok": 1,
+      "SmallTickHit": 1,
+      "LargeTickMiss": 1,
+      "IgnoreMiss": 6
+    },
+    "objects": [
+      {
+        "objectIndex": 0,
+        "startTime": 1000,
+        "objectType": "HitCircle",
+        "result": "Miss",
+        "timeOffset": null,
+        "judgements": []
+      },
+      {
+        "objectIndex": 1,
+        "startTime": 2000,
+        "objectType": "Slider",
+        "result": "Ok",
+        "timeOffset": null,
+        "judgements": [
+          {
+            "type": "SliderHeadCircle",
+            "judgementType": "SliderTickJudgement",
+            "result": "LargeTickMiss",
+            "timeOffset": 152,
+            "gameplayRate": 1,
+            "comboAfter": 0,
+            "highestComboAfter": 0
+          },
+          {
+            "type": "SliderTailCircle",
+            "judgementType": "LegacyTailJudgement",
+            "result": "SmallTickHit",
+            "timeOffset": -28,
+            "gameplayRate": 1,
+            "comboAfter": 0,
+            "highestComboAfter": 0
+          }
+        ]
+      },
+      {
+        "objectIndex": 2,
+        "startTime": 3000,
+        "objectType": "Spinner",
+        "result": "Miss",
+        "timeOffset": null,
+        "judgements": [
+          {
+            "type": "SpinnerTick",
+            "judgementType": "OsuSpinnerTickJudgement",
+            "result": "IgnoreMiss",
+            "timeOffset": 841.3333283662796,
+            "gameplayRate": 1,
+            "comboAfter": 1,
+            "highestComboAfter": 1
+          },
+          {
+            "type": "SpinnerTick",
+            "judgementType": "OsuSpinnerTickJudgement",
+            "result": "IgnoreMiss",
+            "timeOffset": 674.6666567325592,
+            "gameplayRate": 1,
+            "comboAfter": 1,
+            "highestComboAfter": 1
+          },
+          {
+            "type": "SpinnerTick",
+            "judgementType": "OsuSpinnerTickJudgement",
+            "result": "IgnoreMiss",
+            "timeOffset": 508,
+            "gameplayRate": 1,
+            "comboAfter": 1,
+            "highestComboAfter": 1
+          },
+          {
+            "type": "SpinnerTick",
+            "judgementType": "OsuSpinnerTickJudgement",
+            "result": "IgnoreMiss",
+            "timeOffset": 341.3333134651184,
+            "gameplayRate": 1,
+            "comboAfter": 1,
+            "highestComboAfter": 1
+          },
+          {
+            "type": "SpinnerBonusTick",
+            "judgementType": "OsuSpinnerBonusTickJudgement",
+            "result": "IgnoreMiss",
+            "timeOffset": 174.6666865348816,
+            "gameplayRate": 1,
+            "comboAfter": 1,
+            "highestComboAfter": 1
+          },
+          {
+            "type": "SpinnerBonusTick",
+            "judgementType": "OsuSpinnerBonusTickJudgement",
+            "result": "IgnoreMiss",
+            "timeOffset": 8,
+            "gameplayRate": 1,
+            "comboAfter": 1,
+            "highestComboAfter": 1
+          }
+        ]
+      }
+    ],
+    "timing": {
+      "count": 0,
+      "meanMs": null,
+      "urMs": null,
+      "method": "osu.Game.Rulesets.Scoring.HitEventExtensions.CalculateUnstableRate"
+    }
+  }
+}

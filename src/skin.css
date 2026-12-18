@@ -1,0 +1,10 @@
+.skin-library { display: grid; align-content: start; gap: 12px; }
+.skin-list { display: grid; gap: 7px; }
+.skin-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.skin-row { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; justify-content: space-between; }
+.skin-row p { margin: 3px 0 0; }
+.skin-preview { margin: 0; width: min(100%, 440px); text-align: center; }
+.skin-preview canvas { display: block; border-radius: 10px; background: var(--sidebar, #11182b); }
+
+.skin-preview figcaption { margin-top: 8px; }
+.skin-preview .playfield { grid-template:100% / 100%; }

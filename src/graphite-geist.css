@@ -1,0 +1,126 @@
+/* Shared Graphite typography roles and neutral overrides for legacy subviews. */
+.app.graphite-app :where(button, input, select, textarea) {
+  font-family: inherit;
+}
+.app.graphite-app :is(.graphite-rail .nav-item, .graphite-bar .open-file, .g-tablist button,
+  .g-profile-tabs button, .g-catalog-actions button, .g-catalog-table th, .g-transport-row select) {
+  font-weight: 400;
+}
+.app.graphite-app :is(h1, h2, h3, h4, .g-breadcrumb b, .g-catalog-map-title, .g-catalog-map b) {
+  font-family: Manrope, "Segoe UI", sans-serif;
+  font-weight: 500;
+}
+.app.graphite-app :is(time, .time, .g-time-row label, .g-kpis strong, .g-judgements dd,
+  .g-stat-title span, .g-plot-labels, .g-miss-list button > span, .g-catalog-stats dd,
+  .g-catalog-table tbody td:nth-child(n+3), .g-catalog-compare td, .g-catalog-meta > span,
+  .g-catalog-coverage strong, .g-rank-axis, .osu-profile-score, .facts dd) {
+  font-family: Onest, "Segoe UI", sans-serif;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}
+.app.graphite-app :is(.g-catalog-open:not(.secondary), .g-empty-player button:not(.g-empty-import):not(.secondary)) {
+  background: var(--g-text);
+  border: 1px solid var(--g-text);
+  color: var(--g-bg);
+}
+.app.graphite-app :is(.g-catalog-open:not(.secondary), .g-empty-player button:not(.g-empty-import):not(.secondary)):hover {
+  background: #ccc;
+  border-color: #ccc;
+}
+.app.graphite-app .secondary {
+  background: var(--g-raised);
+  border: 1px solid var(--g-line);
+  color: var(--g-text);
+}
+.app.graphite-app .secondary:not(:disabled):hover {
+  background: var(--g-hover);
+  border-color: var(--g-line-strong);
+}
+.app.graphite-app :is(.g-home .panel, .info-strip, .radius-chart, .note-scroll, .visual-evidence .event-mark, .loss-row) {
+  background: var(--g-panel);
+}
+.app.graphite-app :is(.overview-intro .badge, .tag, .badge, .notice) {
+  background: var(--g-raised);
+  border-color: var(--g-line);
+  color: var(--g-muted);
+}
+.app.graphite-app .analysis :is(.visual-evidence, .radius-chart div) {
+  border-color: var(--g-line);
+}
+.app.graphite-app .analysis :is(.visual-evidence small, .attempt-picker label, .event-mark time) {
+  color: var(--g-muted);
+}
+.app.graphite-app .analysis :is(.visual-evidence .event-mark, .loss-row, .note-row button) {
+  color: var(--g-text);
+}
+.app.graphite-app .analysis .visual-evidence button:hover,
+.app.graphite-app .analysis .note-row button:is(:hover, :focus-visible) .stem {
+  background-color: var(--g-hover);
+}
+.app.graphite-app .analysis .note-row button[aria-pressed=true] {
+  background: var(--g-selected);
+  color: #f2ce88; /* Coach selection marker, matching the chart playhead. */
+}
+.app.graphite-app select option {
+  background: var(--g-raised);
+  color: var(--g-text);
+}
+.app.graphite-app :is(.graphite-rail button, .analysis button, .g-catalog button):focus-visible {
+  outline: 2px solid var(--g-focus); outline-offset: 2px;
+}
+
+
+/* Radix draws at 15 × 15. Align the glyph to its label without changing hit areas. */
+.app.graphite-app .g-icon-label > svg {
+  margin-inline-end: 6px;
+  vertical-align: -.16em;
+}
+.app.graphite-app {
+  scrollbar-color: #646464 transparent;
+}
+.app.graphite-app :where(.time-link, summary, .inspector-link) {
+  color: var(--g-text);
+}
+.app.graphite-app .g-catalog-search input::placeholder {
+  color: var(--g-muted);
+  opacity: 1;
+}
+.app.graphite-app .g-catalog-sort {
+  position: relative;
+}
+.app.graphite-app .g-catalog-sort > svg {
+  position: absolute;
+  pointer-events: none;
+  color: var(--g-muted);
+}
+.app.graphite-app .g-catalog-filter > svg {
+  inset-inline-start: 8px;
+}
+.app.graphite-app .g-catalog-filter > select {
+  padding-inline-start: 28px;
+}
+.app.graphite-app .g-catalog-sort:not(.g-catalog-filter) > svg {
+  inset-inline-end: 8px;
+}
+.app.graphite-app .g-catalog-sort:not(.g-catalog-filter) > select {
+  appearance: none;
+  padding-inline: 8px 27px;
+}
+.app.graphite-app .g-catalog-date {
+  white-space: nowrap;
+}
+@media (max-width: 1100px) {
+  .app.graphite-app :is(.g-catalog-table, .g-catalog-compare) .g-catalog-date > span {
+    display: block;
+  }
+  .app.graphite-app .g-catalog-compare :is(th,td) {
+    padding-inline: 3px;
+  }
+}
+.app.graphite-app .g-map-sketch > rect {
+  fill: var(--g-raised);
+}
+.app.graphite-app .analysis :is(.analytics-card, [data-testid="gameplay"]) tbody td:not(:first-child) {
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
+}

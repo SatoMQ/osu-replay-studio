@@ -1,0 +1,161 @@
+{
+  "schemaVersion": 1,
+  "fixtureSet": "osu-standard-reference-vectors",
+  "reviewedUtc": "2026-12-11",
+  "scope": "Formula and format reference vectors only; no vector claims to be an observed stable/lazer gameplay result.",
+  "sources": {
+    "wikiHitWindows": {
+      "url": "https://github.com/ppy/osu-wiki/blob/4d342b094ed541d8a3afcd2f9c8b175fa36e610d/wiki/Beatmap/Overall_difficulty/en.md",
+      "authority": "official osu! wiki",
+      "revision": "ppy/osu-wiki@4d342b094ed541d8a3afcd2f9c8b175fa36e610d",
+      "reviewedUtc": "2026-12-11",
+      "facts": ["osu! base 300/100/50 hit-window formulas", "stable open-boundary rounding note", "stable slider leniency summary", "spinner required rotations per second"]
+    },
+    "wikiApproachRate": {
+      "url": "https://github.com/ppy/osu-wiki/blob/4d342b094ed541d8a3afcd2f9c8b175fa36e610d/wiki/Beatmap/Approach_rate/en.md",
+      "authority": "official osu! wiki",
+      "revision": "ppy/osu-wiki@4d342b094ed541d8a3afcd2f9c8b175fa36e610d",
+      "reviewedUtc": "2026-12-11",
+      "facts": ["AR preempt formula", "AR timing ranges", "DT/HT perceived AR examples"]
+    },
+    "wikiCircleSize": {
+      "url": "https://github.com/ppy/osu-wiki/blob/4d342b094ed541d8a3afcd2f9c8b175fa36e610d/wiki/Beatmap/Circle_size/en.md",
+      "authority": "official osu! wiki",
+      "revision": "ppy/osu-wiki@4d342b094ed541d8a3afcd2f9c8b175fa36e610d",
+      "reviewedUtc": "2026-12-11",
+      "facts": ["osu! circle radius formula", "legacy widescreen correction multiplier", "EZ/HR CS effects", "spinners are not affected by CS"]
+    },
+    "wikiHardRock": {
+      "url": "https://github.com/ppy/osu-wiki/blob/4d342b094ed541d8a3afcd2f9c8b175fa36e610d/wiki/Gameplay/Game_modifier/Hard_Rock/en.md",
+      "authority": "official osu! wiki",
+      "revision": "ppy/osu-wiki@4d342b094ed541d8a3afcd2f9c8b175fa36e610d",
+      "reviewedUtc": "2026-12-11",
+      "facts": ["HR increases CS/AR/OD by 1.3/1.4/1.4 with caps", "HR mirrors the playfield vertically in osu!"]
+    },
+    "wikiDoubleTime": {
+      "url": "https://github.com/ppy/osu-wiki/blob/4d342b094ed541d8a3afcd2f9c8b175fa36e610d/wiki/Gameplay/Game_modifier/Double_Time/en.md",
+      "authority": "official osu! wiki",
+      "revision": "ppy/osu-wiki@4d342b094ed541d8a3afcd2f9c8b175fa36e610d",
+      "reviewedUtc": "2026-12-11",
+      "facts": ["default DT rate 1.5x"]
+    },
+    "wikiHalfTime": {
+      "url": "https://github.com/ppy/osu-wiki/blob/4d342b094ed541d8a3afcd2f9c8b175fa36e610d/wiki/Gameplay/Game_modifier/Half_Time/en.md",
+      "authority": "official osu! wiki",
+      "revision": "ppy/osu-wiki@4d342b094ed541d8a3afcd2f9c8b175fa36e610d",
+      "reviewedUtc": "2026-12-11",
+      "facts": ["default HT rate 0.75x"]
+    },
+    "wikiUnstableRate": {
+      "url": "https://github.com/ppy/osu-wiki/blob/4d342b094ed541d8a3afcd2f9c8b175fa36e610d/wiki/Gameplay/Unstable_rate/en.md",
+      "authority": "official osu! wiki",
+      "revision": "ppy/osu-wiki@4d342b094ed541d8a3afcd2f9c8b175fa36e610d",
+      "reviewedUtc": "2026-12-11",
+      "facts": ["UR is 10 times the standard deviation of hit errors", "pre-lazer errors use map time", "lazer release 2023.1130.0 and later reports UR in real time"]
+    },
+    "wikiOsuFile": {
+      "url": "https://github.com/ppy/osu-wiki/blob/4d342b094ed541d8a3afcd2f9c8b175fa36e610d/wiki/Client/File_formats/osu_(file_format)/en.md",
+      "authority": "official osu! wiki",
+      "revision": "ppy/osu-wiki@4d342b094ed541d8a3afcd2f9c8b175fa36e610d",
+      "reviewedUtc": "2026-12-11",
+      "facts": ["hit object coordinates and times are osu!pixels and audio-relative milliseconds", "circle/slider/spinner type bits and object parameter forms"]
+    },
+    "lazerHitWindowsSource": {
+      "url": "https://github.com/ppy/osu/blob/554afa934fdf22339822a3976845dc46c0effd55/osu.Game.Rulesets.Osu/Scoring/OsuHitWindows.cs",
+      "authority": "official ppy/osu source snapshot",
+      "revision": "554afa934fdf22339822a3976845dc46c0effd55",
+      "facts": ["osu! hit-window implementation floors calculated ranges and subtracts 0.5ms"],
+      "limitation": "This pinned lazer source does not prove a specific closed-source stable build has identical behavior."
+    }
+  },
+  "independentVectors": {
+    "difficultyAndMods": [
+      {
+        "id": "base-od5",
+        "input": { "cs": 5, "ar": 8, "od": 5, "mods": [], "rate": 1 },
+        "expected": { "effectiveCs": 5, "effectiveAr": 8, "effectiveOd": 5, "circleRadiusOsuPixels": 32.01312, "preemptMsMap": 750, "hitWindowsRawMs": { "300": 50, "100": 100, "50": 150 }, "hitWindowsFlooredMinusHalfMs": { "300": 49.5, "100": 99.5, "50": 149.5 } },
+        "evidence": ["wikiCircleSize", "wikiApproachRate", "wikiHitWindows", "lazerHitWindowsSource"]
+      },
+      {
+        "id": "hard-rock-caps-and-mirror",
+        "input": { "cs": 8, "ar": 8, "od": 8, "mods": ["HR"], "rate": 1, "object": { "x": 100, "y": 96 } },
+        "expected": { "effectiveCs": 10, "effectiveAr": 10, "effectiveOd": 10, "circleRadiusOsuPixels": 9.603936, "preemptMsMap": 450, "hitWindowsRawMs": { "300": 20, "100": 60, "50": 100 }, "playfieldObject": { "x": 100, "y": 288 } },
+        "evidence": ["wikiCircleSize", "wikiApproachRate", "wikiHitWindows", "wikiHardRock"]
+      },
+      {
+        "id": "easy-halves-difficulty-settings",
+        "input": { "cs": 4, "ar": 8, "od": 8, "mods": ["EZ"], "rate": 1 },
+        "expected": { "effectiveCs": 2, "effectiveAr": 4, "effectiveOd": 4, "circleRadiusOsuPixels": 45.4586304, "preemptMsMap": 1320, "hitWindowsRawMs": { "300": 56, "100": 108, "50": 160 } },
+        "evidence": ["wikiCircleSize", "wikiApproachRate", "wikiHitWindows"]
+      },
+      {
+        "id": "dt-and-ht-map-time",
+        "input": { "objectTimeMapMs": 3000, "rates": { "DT": 1.5, "HT": 0.75 }, "ar": 8, "od": 5 },
+        "expected": { "dtObjectTimeRealMs": 2000, "htObjectTimeRealMs": 4000, "dtPerceivedAr": 9.6, "htPerceivedAr": 6.5, "basePreemptMsMap": 750, "dtPreemptMsReal": 500, "htPreemptMsReal": 1000, "dtPerceivedArNominalPreemptMs": 510, "htPerceivedArNominalPreemptMs": 975, "dtHitWindowsRawMs": { "300": 33.333333333333336, "100": 66.66666666666667, "50": 100 }, "htHitWindowsRawMs": { "300": 66.66666666666667, "100": 133.33333333333334, "50": 200 } },
+        "evidence": ["wikiDoubleTime", "wikiHalfTime", "wikiApproachRate", "wikiHitWindows"]
+      }
+    ],
+    "objectAndJudgementCases": [
+      {
+        "id": "osu-file-object-kinds",
+        "input": { "circle": "256,192,1000,1,0,0:0:0:0:", "slider": "128,192,2000,2,0,L|256:192,1,128", "spinner": "256,192,3000,8,0,4000,0:0:0:0:" },
+        "expected": { "circle": { "x": 256, "y": 192, "timeMsAudioRelative": 1000, "kind": "circle" }, "slider": { "x": 128, "y": 192, "timeMsAudioRelative": 2000, "kind": "slider", "curve": "L", "spanCount": 1, "lengthOsuPixels": 128 }, "spinner": { "x": 256, "y": 192, "timeMsAudioRelative": 3000, "kind": "spinner", "endTimeMsAudioRelative": 4000 } },
+        "evidence": ["wikiOsuFile"]
+      },
+      {
+        "id": "od5-circle-error-boundaries",
+        "input": { "od": 5, "signedErrorMs": [-150, -149, -100, -99, -50, -49, 0, 49, 50, 99, 100, 149, 150] },
+        "expected": { "nominalRoundedWindowJudgements": ["miss", "50", "50", "100", "100", "300", "300", "300", "100", "100", "50", "50", "miss"], "flooredMinusHalfWindowJudgements": ["miss", "50", "50", "100", "100", "300", "300", "300", "100", "100", "50", "50", "miss"], "boundaryPolicy": "Reference uses integer-millisecond errors and strict inclusion below each rounded window; sub-millisecond equality details are implementation-specific." },
+        "evidence": ["wikiHitWindows", "lazerHitWindowsSource"],
+        "confidence": "formula-derived; no client execution"
+      },
+      {
+        "id": "lazer-successful-head-window-boundaries",
+        "input": { "od": [0, 5, 10], "signedErrorMsResolution": 1 },
+        "expected": [
+          { "od": 0, "hit50WindowRawMs": 200, "lazerHit50WindowMs": 199.5, "largestIncludedIntegerOffsetMs": 199, "smallestExcludedIntegerOffsetMs": 200 },
+          { "od": 5, "hit50WindowRawMs": 150, "lazerHit50WindowMs": 149.5, "largestIncludedIntegerOffsetMs": 149, "smallestExcludedIntegerOffsetMs": 150 },
+          { "od": 10, "hit50WindowRawMs": 100, "lazerHit50WindowMs": 99.5, "largestIncludedIntegerOffsetMs": 99, "smallestExcludedIntegerOffsetMs": 100 }
+        ],
+        "evidence": ["lazerHitWindowsSource"],
+        "confidence": "the pinned ppy/osu implementation floors calculated windows and subtracts 0.5ms; tests assert this code's production candidate-search behavior at the exported 1ms resolution"
+      },
+      {
+        "id": "slider-spinner-distinguishers",
+        "input": { "od": 5, "sliderHeadErrorMs": 80, "sliderHeadAndTrackingSucceeded": true, "spinnerDurationMs": 1000 },
+        "expected": { "stableClassicSliderHeadJudgement": "300 (stable leniency allows a slider reward within the 50 window)", "spinnerClearRequirementSpinsPerSecond": 5, "actualSpinnerClear": null, "lazerSliderJudgement": null },
+        "evidence": ["wikiHitWindows"],
+        "confidence": "slider statement is a documented stable behavior; lazer exact result intentionally unknown in this fixture"
+      },
+      {
+        "id": "missing-tap-is-not-a-reconstructed-game-judgement",
+        "input": { "objectKind": "circle", "objectTimeMs": 5000, "tapEvents": [], "cursorCoverageComplete": false },
+        "expected": { "reconstructedTimingErrorMs": null, "gameJudgement": null, "miss": null, "reason": "insufficient observations; absent action alone does not establish a game miss" },
+        "evidence": ["wikiOsuFile"],
+        "confidence": "policy vector; not a claim about osu! client scoring"
+      }
+    ],
+    "unstableRate": [
+      {
+        "id": "stable-map-time-versus-lazer-real-time",
+        "input": { "realTimeErrorsMs": [-10, 0, 10], "rates": { "NM": 1, "DT": 1.5, "HT": 0.75 } },
+        "expected": { "populationStdDevMs": 8.16496580927726, "stableNmUr": 81.6496580927726, "stableDtMapTimeUr": 122.4744871391589, "stableHtMapTimeUr": 61.23724356957945, "lazer2023_1130_or_laterUrRegardlessOfRate": 81.6496580927726 },
+        "evidence": ["wikiUnstableRate"],
+        "confidence": "mathematical formula; stable/lazer version boundary is as stated by the wiki, no client binary was run"
+      },
+      {
+        "id": "low-ur-does-not-imply-accuracy",
+        "input": { "errorsMs": [89, 90, 91], "od": 10 },
+        "expected": { "populationStdDevMs": 0.816496580927726, "ur": 8.16496580927726, "meanErrorMs": 90, "timingJudgementAtAllThreeErrors": "50 by OD10 nominal windows", "accuracyConclusion": null },
+        "evidence": ["wikiUnstableRate", "wikiHitWindows"],
+        "confidence": "formula-derived illustration; whether these times produce recorded hit events is not tested"
+      }
+    ]
+  },
+  "unverified": [
+    "No closed-source stable client build was executed; stable version-specific input rounding, replay timestamp conversion, slider judgement details, and spinner clear outcomes are not certified here.",
+    "No osu!lazer binary was executed; only one pinned official source file is cited and it does not establish all lazer versions, mods, Classic settings, notelock, or score handling.",
+    "This synthetic set has no .osr replay, beatmap archive, score file, or client-captured event trace; no actual game miss or judgement is asserted.",
+    "Coordinate mirroring and CS radius are rule/formula vectors, not screen-pixel rendering samples."
+  ]
+}

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="96" height="96" viewBox="0 0 96 96">
+  <title>Rose Circuit — synthetic player emblem</title>
+  <rect width="96" height="96" rx="14" fill="#211c20"/>
+  <g fill="none" stroke="#cf9aa9" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M22 65V47a24 24 0 0 1 24-24h12a16 16 0 0 1 0 32H45a8 8 0 0 1 0-16h10"/>
+    <path d="M30 71V47a16 16 0 0 1 16-16h12a8 8 0 1 1 0 16h-9"/>
+    <path d="m51 55 18 18M59 55l13 13"/>
+  </g><circle cx="55" cy="39" r="3" fill="#dfb1bd"/>
+</svg>

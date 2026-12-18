@@ -1,0 +1,33 @@
+.osu-profile,
+.osu-profile-fixture { display: grid; gap: 14px; min-width: 0; }
+.osu-profile-heading,
+.osu-profile-status,
+.osu-profile-identity,
+.osu-profile-actions { display: flex; align-items: center; flex-wrap: wrap; gap: 10px 14px; }
+.osu-profile-heading { justify-content: space-between; }
+.osu-profile-heading .hint { margin-top: 4px; }
+.osu-profile-binding { color: var(--text); overflow-wrap: anywhere; }
+.osu-profile small,
+.osu-profile-status,
+.osu-profile-range { color: var(--muted); font-size: .75rem; }
+.osu-profile-binding small,
+.osu-profile-plays small { display: block; margin-top: 3px; }
+.osu-profile-status .tag { color: var(--accent-soft); }
+.osu-profile-avatar { width: 48px; height: 48px; color: var(--accent-soft); background: var(--elevated); border: 1px solid var(--border); border-radius: 12px; }
+.osu-profile-avatar :is(circle, path) { fill: none; stroke: currentColor; stroke-width: 1.5; }
+.osu-profile-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(7.5rem, 1fr)); gap: 12px; margin: 0; padding: 14px 0; border-block: 1px solid var(--border); }
+.osu-profile-stats dt { color: var(--muted); font-size: .75rem; }
+.osu-profile-stats dd { margin: 4px 0 0; font-size: 1.15rem; font-weight: 650; font-variant-numeric: tabular-nums; }
+.osu-profile-history > .g-rank-plot > svg { display: block; width: 100%; max-height: 135px; margin-top: 10px; }
+.osu-profile-chart-grid { fill: none; stroke: var(--border); }
+.osu-profile-chart-line { fill: none; stroke: var(--accent-soft); stroke-width: 1.5; stroke-linejoin: round; }
+.osu-profile-chart-point { fill: var(--accent-soft); }
+.osu-profile-range { display: flex; justify-content: space-between; gap: 6px; margin-top: 3px; }
+.osu-profile-lists { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr)); gap: 14px; }
+.osu-profile-plays ul { list-style: none; padding: 0; margin: 4px 0 0; }
+.osu-profile-plays li { display: grid; grid-template-columns: auto minmax(0, 1fr) auto; align-items: center; gap: 8px; padding: 8px 0; border-bottom: 1px solid var(--border); font-size: .825rem; }
+.osu-profile-plays strong { overflow-wrap: anywhere; }
+.osu-profile-grade { min-width: 26px; padding: 3px 4px; text-align: center; border-radius: 4px; color: var(--accent-soft); background: var(--elevated); }
+.osu-profile-score { white-space: nowrap; text-align: right; font-variant-numeric: tabular-nums; }
+.osu-profile-form { display: flex; flex-wrap: wrap; align-items: end; gap: 8px 14px; }
+.osu-profile-form label { margin: 0; }

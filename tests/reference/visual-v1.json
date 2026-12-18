@@ -1,0 +1,5 @@
+{
+  "catalog": {"version":1,"findings":["focus"],"visuals":["miss"],"populations":[{"source":"recorded_samples","unit":"radii","eligible":5,"measured":5,"excluded":0}],"retests":[]},
+  "bad": {"version":1,"evidence":["position"],"visuals":["miss"]},
+  "incomplete": {"indices":[1,3],"start_ms":20,"end_ms":30,"count_300":3,"offset_ms":[1,null,3]}
+}

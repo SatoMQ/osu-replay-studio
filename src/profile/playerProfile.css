@@ -1,0 +1,160 @@
+/* Same Graphite shell, with a distinct source and an honest local data scope. */
+.g-player-profile {
+  display: grid;
+  align-content: start;
+  gap: 12px;
+  min-width: 0;
+}
+.g-player-tabs-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 4px 12px;
+  border-bottom: 1px solid var(--g-line);
+}
+.g-player-tabs { display: flex; flex-wrap: wrap; gap: 2px; min-width: 0; }
+.g-player-profile .g-player-tabs button {
+  min-height: 40px;
+  border-radius: 0;
+  border: 0;
+  border-bottom: 2px solid transparent;
+  background: transparent;
+  color: var(--g-muted);
+  font-weight: 400;
+  font-size: 13px;
+  padding: 8px 12px;
+  text-align: left;
+}
+.g-player-profile .g-player-tabs button:hover { color: var(--g-text); }
+.g-player-profile .g-player-tabs [aria-selected="true"] { border-bottom-color: var(--g-accent); color: var(--g-text); }
+.g-player-profile .g-player-tabs [aria-selected="true"] svg { color: var(--g-accent); }
+.g-player-source,
+.g-public-status,
+.g-local-notice { display: inline-flex; align-items: center; gap: 6px; color: var(--g-muted); font-size: 12px; }
+.g-player-source { padding: 4px 0; }
+.g-player-source svg,
+.g-public-status svg,
+.g-local-notice svg { color: var(--g-accent); flex: none; }
+.g-player-column { min-width: 0; display: grid; align-content: start; gap: 12px; }
+.g-player-profile .g-local-muted { color: var(--g-muted); line-height: 1.45; }
+.g-player-profile h3 + .g-local-muted,
+.g-player-profile .g-local-panel-head + .g-local-muted { margin-top: 8px; }
+
+.g-local-identity {
+  display: grid;
+  grid-template-columns: auto minmax(0, .85fr) minmax(0, 1.3fr);
+  align-items: center;
+  gap: 12px 16px;
+}
+.g-local-name { min-width: 0; overflow-wrap: anywhere; }
+.g-player-profile .g-local-name p { margin-top: 4px; color: var(--g-muted); }
+.g-local-name small { display: block; margin-top: 4px; font-size: 12px; }
+.g-local-kpis,
+.g-local-trend dl { display: grid; grid-template-columns: repeat(3, minmax(0,1fr)); margin: 0; font-variant-numeric: tabular-nums; }
+.g-local-kpis div,
+.g-local-trend dl div { min-width: 0; display: flex; flex-direction: column-reverse; gap: 4px; padding-inline: 12px 6px; border-inline-start: 1px solid var(--g-line); }
+.g-local-kpis dt,
+.g-local-trend dt { font-size: 11px; color: var(--g-muted); line-height: 1.35; }
+.g-local-kpis dd,
+.g-local-trend dd { margin: 0; font-family: Onest, "Segoe UI", sans-serif; font-size: clamp(16px,1.58vw,22px); font-weight: 500; line-height: 1.2; white-space: nowrap; }
+.g-local-identity-actions { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; justify-content: flex-end; }
+
+.g-local-panel-head { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 8px 12px; }
+.g-local-panel-head > span { color: var(--g-muted); font-size: 12px; }
+.g-local-period { display: flex; align-items: center; gap: 8px; color: var(--g-muted); font-size: 12px; }
+.g-local-period select, .g-local-filters select { min-height: 32px; padding: 4px 8px; }
+.g-local-filters { display: flex; flex-wrap: wrap; align-items: end; gap: 8px 12px; margin-block: 12px; }
+.g-local-filters label,
+.g-local-form label { display: grid; min-width: 0; gap: 4px; color: var(--g-muted); font-size: 12px; }
+.g-local-filters label:first-child { flex: 0 1 232px; }
+.g-local-filters label > select { max-width: 100%; }
+.g-local-cohort-meta { display: flex; align-items: center; flex-wrap: wrap; gap: 6px; color: var(--g-muted); font-size: 12px; padding-block: 6px; }
+.g-local-cohort-details { min-width: 0; color: var(--g-muted); font-size: 12px; }
+.g-local-cohort-details summary { width: fit-content; padding: 6px 2px; cursor: pointer; }
+.g-local-cohort-details summary:hover, .g-local-cohort-details summary:focus-visible { color: var(--g-text); }
+.g-local-cohort-details[open] { flex-basis: 100%; }
+.g-local-cohort-details dl { margin: 4px 0; padding: 6px 0 0; border-top: 1px solid var(--g-line); }
+.g-local-cohort-details dl div { display: grid; grid-template-columns: minmax(112px, 30%) 1fr; gap: 8px; padding-block: 3px; }
+.g-local-cohort-details dd { margin: 0; overflow-wrap: anywhere; color: var(--g-text); font-variant-numeric: tabular-nums; }
+.g-player-profile .g-local-notice { align-items: start; display: flex; margin-block: 10px 8px; padding: 8px 10px; border: 1px solid var(--g-line); border-radius: 6px; line-height: 1.45; background: var(--g-raised); }
+.g-local-notice svg { margin-top: 2px; }
+.g-local-notice b { color: var(--g-text); font-weight: 500; }
+
+.g-local-table { margin-top: 8px; }
+.g-local-table tbody tr { cursor: auto; }
+.g-local-table th { white-space: normal; }
+.g-local-table :is(td,th):first-child { padding-inline-start: 4px; }
+.g-local-attempt-tag {
+  display: inline-block; vertical-align: middle; margin-inline-end: 6px;
+  width: 18px; text-align: center; font-size: 11px;
+  border: 1px solid var(--g-line); border-radius: 4px; color: var(--g-muted); background: var(--g-raised);
+}
+.g-player-profile .g-local-attempt,
+.g-player-profile .g-local-replay-title {
+  color: var(--g-text); text-decoration: none; padding: 2px; text-align: left; font-weight: 500;
+}
+.g-player-profile :is(.g-local-attempt,.g-local-replay-title):hover { text-decoration: underline; }
+.g-player-profile .g-local-attempt time { color: inherit; }
+.g-local-compare-note { display: grid; gap: 2px; margin-top: 8px; }
+.g-local-coverage { display: block; margin-top: 8px; line-height: 1.45; }
+.g-local-projection-status { margin-top: 8px; }
+
+.g-local-trend { margin-top: 12px; }
+.g-local-trend dl { grid-template-columns: repeat(2, minmax(0,1fr)); }
+.g-local-trend-chart { margin: 16px 0 12px; min-width: 0; }
+.g-local-trend-chart figcaption { display: flex; align-items: baseline; flex-wrap: wrap; gap: 2px 10px; }
+.g-local-trend-chart figcaption strong { color: var(--g-text); font: 500 14px Manrope, "Segoe UI", sans-serif; }
+.g-local-trend-chart figcaption span, .g-ur-axis-note { color: var(--g-muted); font-size: 12px; }
+.g-ur-grid { display: grid; grid-template-columns: max-content minmax(0,1fr); column-gap: 8px; margin: 14px 5px 0 0; }
+.g-ur-grid svg { display: block; width: 100%; height: 116px; overflow: visible; }
+.g-ur-y, .g-ur-x { position: relative; font: 400 12px/1.2 Onest, "Segoe UI", sans-serif; color: var(--g-muted); font-variant-numeric: tabular-nums; }
+.g-ur-y { display: grid; grid-template-columns: max-content; }
+.g-ur-y span { grid-area: 1/1; position: relative; height: fit-content; transform: translateY(-50%); text-align: right; }
+.g-ur-x { grid-column: 2; margin-top: 9px; height: 16px; }
+.g-ur-x span { position: absolute; transform: translateX(-50%); white-space: nowrap; }
+.g-ur-x span[data-at="0"] { transform: none; }
+.g-ur-x span[data-at="100"] { transform: translateX(-100%); }
+.g-ur-axis-note { margin-top: 3px; text-align: right; line-height: 1.4; }
+.g-local-trend-chart path { stroke: var(--g-line); fill: none; vector-effect: non-scaling-stroke; }
+.g-local-trend-chart polyline { stroke: var(--g-accent); stroke-width: 1.5; fill: none; vector-effect: non-scaling-stroke; }
+.g-local-trend-chart circle { fill: var(--g-accent); }
+
+.g-local-calendar .g-calendar-day[data-outside="true"] { opacity: .46; }
+.g-local-calendar .g-calendar-day[aria-current="date"] { border-color: var(--g-line-strong); }
+.g-local-episodes { list-style: none; padding: 0; margin: 8px 0 0; }
+.g-local-episodes li + li { border-top: 1px solid var(--g-line); }
+.g-player-profile .g-local-episode {
+  display: grid; grid-template-columns: auto minmax(0,1fr); align-items: center; gap: 8px;
+  color: var(--g-text); background: transparent; padding: 8px 4px 8px 0; border: 0; width: 100%; text-align: left;
+}
+.g-player-profile .g-local-episode:hover { background: var(--g-hover); }
+.g-local-episode-icon { width: 32px; height: 32px; display: grid; place-items: center; background: var(--g-raised); border: 1px solid var(--g-line); border-radius: 6px; color: var(--g-muted); }
+.g-local-episode b, .g-local-episode small { display: block; overflow-wrap: anywhere; }
+.g-local-episode b { margin-bottom: 2px; font-weight: 500; }
+.g-local-episode time { font-weight: 500; }
+.g-local-retest { padding-top: 10px; margin-top: 8px; border-top: 1px solid var(--g-line); }
+.g-local-retest strong { font-weight: 500; }
+.g-player-profile .g-local-retest p { margin-block: 4px; }
+.g-local-retest small { display: block; }
+.g-local-name-form form { margin-top: 8px; }
+.g-local-name-form summary + p { margin-top: 8px; }
+.g-local-form { display: flex; flex-wrap: wrap; gap: 8px; align-items: end; }
+.g-local-form input { width: min(100%, 260px); }
+
+.g-public-intro { display: flex; align-items: flex-start; gap: 12px 16px; }
+.g-player-profile .g-public-intro p { margin-top: 6px; color: var(--g-muted); line-height: 1.45; }
+.g-public-status { margin-top: 12px; }
+.g-public-local button { margin-top: 12px; text-align: left; }
+
+@media (max-width: 1100px) {
+  .g-player-profile .g-profile-avatar { width: 64px; height: 64px; }
+  .g-player-profile .g-profile-avatar svg { width: 32px; height: 32px; }
+  .g-local-identity { gap: 8px 12px; }
+  .g-local-kpis div, .g-local-trend dl div { padding-inline: 8px 4px; }
+}
+@media (max-width: 820px) {
+  .g-local-identity { grid-template-columns: auto minmax(0,1fr); }
+  .g-local-kpis,.g-local-identity-actions { grid-column: 1/-1; }
+  .g-local-identity-actions { justify-content: flex-start; }
+}

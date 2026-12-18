@@ -1,0 +1,23 @@
+osu file format v14
+
+[General]
+AudioFilename: test.mp3
+Mode: 0
+
+[Metadata]
+Title: Synthetic
+Artist: Test
+Creator: Test
+Version: Test
+
+[Difficulty]
+SliderMultiplier: 1.4
+SliderTickRate: 1
+
+[TimingPoints]
+0,500,4,2,1,100,1,0
+
+[HitObjects]
+256,192,1000,1,0,0:0:0:0:
+128,128,2000,2,0,L|268:128,1,140
+256,192,3000,8,0,4000

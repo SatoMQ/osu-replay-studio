@@ -1,0 +1,171 @@
+{
+  "user": {
+    "id": 9100000002,
+    "username": "Slate Echo",
+    "avatar_key": "slate-echo",
+    "country_code": "FI",
+    "statistics": {
+      "pp": 3287.4,
+      "hit_accuracy": 96.31,
+      "global_rank": 76208,
+      "country_rank": 1321
+    },
+    "rank_history": {
+      "end_ms": 1797465600000,
+      "data": [
+        78512,
+        78303,
+        78371,
+        78212,
+        78042,
+        77781,
+        77560,
+        77681,
+        77754,
+        77492,
+        77398,
+        77437,
+        77158,
+        77063,
+        76919,
+        76684,
+        76922,
+        77013,
+        76903,
+        77186,
+        77251,
+        76897,
+        76801,
+        76631,
+        76480,
+        76385,
+        76283,
+        76479,
+        76376,
+        76208
+      ]
+    }
+  },
+  "best": [
+    {
+      "id": 70200001,
+      "beatmapset": {
+        "title": "The Last Aperture"
+      },
+      "beatmap": {
+        "version": "Night Print"
+      },
+      "rank": "S",
+      "mods": [
+        {
+          "acronym": "HD"
+        }
+      ],
+      "accuracy": 0.9907,
+      "pp": 182.56,
+      "played_at_ms": 1797355232000
+    },
+    {
+      "id": 70200002,
+      "beatmapset": {
+        "title": "Alpine Clockwork"
+      },
+      "beatmap": {
+        "version": "Pinwheel"
+      },
+      "rank": "A",
+      "mods": [],
+      "accuracy": 0.9781,
+      "pp": 173.24,
+      "played_at_ms": 1797196569000
+    },
+    {
+      "id": 70200003,
+      "beatmapset": {
+        "title": "Hush Decay"
+      },
+      "beatmap": {
+        "version": "Interval"
+      },
+      "rank": "S",
+      "mods": [
+        {
+          "acronym": "HR"
+        }
+      ],
+      "accuracy": 0.9944,
+      "pp": 165.7,
+      "played_at_ms": 1795424929000
+    },
+    {
+      "id": 70200004,
+      "beatmapset": {
+        "title": "Salt on Glass"
+      },
+      "beatmap": {
+        "version": "Courier"
+      },
+      "rank": "A",
+      "mods": [
+        {
+          "acronym": "DT"
+        }
+      ],
+      "accuracy": 0.9763,
+      "pp": 151.89,
+      "played_at_ms": 1797279127000
+    }
+  ],
+  "recent": [
+    {
+      "id": 70200005,
+      "beatmapset": {
+        "title": "Hush Decay"
+      },
+      "beatmap": {
+        "version": "Interval"
+      },
+      "rank": "A",
+      "mods": [
+        {
+          "acronym": "HR"
+        }
+      ],
+      "accuracy": 0.9677,
+      "pp": 128.36,
+      "played_at_ms": 1797441912000
+    },
+    {
+      "id": 70200006,
+      "beatmapset": {
+        "title": "Analog Weather"
+      },
+      "beatmap": {
+        "version": "Shortwave"
+      },
+      "rank": "B",
+      "mods": [],
+      "accuracy": 0.9338,
+      "pp": null,
+      "played_at_ms": 1797440965000
+    },
+    {
+      "id": 70200001,
+      "beatmapset": {
+        "title": "The Last Aperture"
+      },
+      "beatmap": {
+        "version": "Night Print"
+      },
+      "rank": "S",
+      "mods": [
+        {
+          "acronym": "HD"
+        }
+      ],
+      "accuracy": 0.9907,
+      "pp": 182.56,
+      "played_at_ms": 1797355232000
+    }
+  ]
+}

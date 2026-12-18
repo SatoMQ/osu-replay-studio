@@ -1,0 +1,33 @@
+[package]
+name = "osu-replay-studio"
+version = "0.2.0"
+edition = "2021"
+
+[features]
+e2e-tests = []
+osu-profile-mock = []
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tempfile = "3"
+bincode = "1.3.3"
+replay-automation = { path = "../crates/automation" }
+replay-skin = { path = "../crates/skin" }
+rusqlite = { version = "0.43", features = ["bundled"] }
+rfd = { version = "0.18", default-features = false, features = ["xdg-portal"] }
+replay-library = { path = "../crates/library" }
+replay-telemetry = { path = "../crates/telemetry" }
+liblzma = "0.4"
+md5 = "0.7"
+rosu-map = "0.2"
+rosu-replay = "0.3"
+reqwest = { version = "0.13", default-features = false, features = ["native-tls", "json"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tauri = { version = "2", features = [] }
+url = "2"
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.61", features = ["Win32_Security_Credentials", "Win32_Foundation"] }
